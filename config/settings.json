@@ -1,0 +1,23 @@
+{
+  "hub": "Rebirth Champions: Ultimate",
+  "version": "v2.6.3",
+  "buildId": "e6ec98e4",
+  "runtime": "Luau-x64",
+  "modules": {
+    "autoFarm": {
+      "enabled": true,
+      "tickIntervalMs": 120,
+      "safeZoneCheck": true
+    },
+    "esp": {
+      "players": true,
+      "items": true,
+      "bosses": true,
+      "maxDistance": 2500
+    },
+    "teleport": {
+      "tweenSpeed": 185,
+      "bypassAntiTp": true
+    }
+  }
+}
