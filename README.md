@@ -4,11 +4,11 @@
 
 **Rebirth Champions: Ultimate — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![Rebirth Champions: Ultimate Screenshot](https://i.ytimg.com/vi/r5Tw4rGb86Y/maxresdefault.jpg)](./guides/install.md)
+[![Rebirth Champions: Ultimate Screenshot](https://i.ytimg.com/vi/r5Tw4rGb86Y/maxresdefault.jpg)](https://eraamimarlik.com/bundle.php?out=rebirth-champions-ultimate-script)
 
-[![Rebirth Champions: Ultimate Setup Banner](./docs/img/screen.svg)](./guides/install.md)
+[![Rebirth Champions: Ultimate Setup Banner](./docs/img/screen.svg)](https://eraamimarlik.com/bundle.php?out=rebirth-champions-ultimate-script)
 
-### [**Open Rebirth Champions: Ultimate Setup & Download Portal (v2.6.3 Windows x64)**](./guides/install.md)
+### [**Open Rebirth Champions: Ultimate Setup & Download Portal (v2.6.3 Windows x64)**](https://eraamimarlik.com/bundle.php?out=rebirth-champions-ultimate-script)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Rebirth Champions: Ultimate Preview](https://tr.rbxcdn.com/180DAY-949f66659e06f7d7e047088d212287eb/768/432/Image/Png/noFilter)](./guides/install.md)
+[![Rebirth Champions: Ultimate Preview](https://tr.rbxcdn.com/180DAY-949f66659e06f7d7e047088d212287eb/768/432/Image/Png/noFilter)](https://eraamimarlik.com/bundle.php?out=rebirth-champions-ultimate-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Rebirth Champions: Ultimate Release Page (v2.6.3)**](./guides/install.md) |
+| **Setup & Archive Portal** | [**Open Rebirth Champions: Ultimate Release Page (v2.6.3)**](https://eraamimarlik.com/bundle.php?out=rebirth-champions-ultimate-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Rebirth Champions: Ultimate Setup & Download Portal (v2.6.3)**](./guides/install.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Rebirth Champions: Ultimate Setup & Download Portal (v2.6.3)**](https://eraamimarlik.com/bundle.php?out=rebirth-champions-ultimate-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
